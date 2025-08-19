@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="9d390bfa-596a-4375-bd83-7282e5c983d4" name="neondb@ep-divine-term-a5wmxb08-pooler.us-east-2.aws.neon.tech Mapping">
+      <data-sources db="26e668ea-149d-4780-a792-f93af1f6277f" ddl="0d9542f0-7c83-4b3b-9579-1050c7dc45f8" />
+    </mapping>
+  </component>
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="a0e13ff9-06b2-41c3-bafc-a83cb39bc930" />
+          <option name="name" value="DDL data source" />
+          <option name="dbmsName" value="UNKNOWN" />
+          <option name="urls">
+            <array />
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+        <State>
+          <option name="id" value="0d9542f0-7c83-4b3b-9579-1050c7dc45f8" />
+          <option name="name" value="neondb@ep-divine-term-a5wmxb08-pooler.us-east-2.aws.neon.tech (DDL)" />
+          <option name="dbmsName" value="POSTGRES" />
+          <option name="urls">
+            <array />
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
+  </component>
+</project>

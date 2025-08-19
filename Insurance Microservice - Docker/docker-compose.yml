@@ -1,0 +1,6 @@
+services:
+  policy:
+    container_name: policy1
+    image:
+  member:
+  kafka:
